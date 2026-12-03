@@ -1,1 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e16"/><stop offset="1" stop-color="#166534"/></linearGradient></defs><rect width="1200" height="600" fill="url(#g)"/><g opacity="0.14"><circle cx="1050" cy="90" r="180" fill="#faf6ef"/><circle cx="120" cy="520" r="140" fill="#faf6ef"/></g><g><rect x="180" y="130" width="240" height="320" rx="8" fill="#faf6ef" transform="rotate(-8 300 290)"/><rect x="330" y="110" width="240" height="320" rx="8" fill="#fffdf7" transform="rotate(-2 450 270)"/><rect x="480" y="130" width="240" height="320" rx="8" fill="#f5f0e6" transform="rotate(5 600 290)"/><g fill="#14532d"><rect x="360" y="160" width="180" height="14" rx="4"/><rect x="360" y="195" width="180" height="10" rx="4" fill="#a8a29e"/><rect x="360" y="220" width="180" height="10" rx="4" fill="#a8a29e"/><rect x="360" y="245" width="120" height="10" rx="4" fill="#a8a29e"/></g><rect x="510" y="170" width="180" height="14" rx="4" fill="#14532d"/><rect x="510" y="205" width="180" height="10" rx="4" fill="#a8a29e"/><rect x="510" y="230" width="180" height="10" rx="4" fill="#a8a29e"/><rect x="510" y="255" width="120" height="10" rx="4" fill="#a8a29e"/></g><circle cx="880" cy="290" r="110" fill="#e11d48"/><path d="M880 225 v110 M835 280 l45 45 45-45" stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="880" y="480" font-family="Georgia,serif" font-size="34" font-weight="bold" fill="#fefce8" text-anchor="middle">PDF &#183; EPUB &#183; DOCX &#183; PPTX &#183; TXT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#052e16"/><stop offset=".55" stop-color="#14532d"/><stop offset="1" stop-color="#166534"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#f1ead9"/>
+</linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.35"/></filter>
+<filter id="sh2" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000000" flood-opacity="0.30"/></filter>
+</defs>
+<rect width="1200" height="600" fill="url(#bg)"/>
+<circle cx="1090" cy="60" r="160" fill="#faf6ef" opacity="0.07"/>
+<circle cx="70" cy="550" r="130" fill="#faf6ef" opacity="0.06"/>
+<circle cx="1010" cy="520" r="60" fill="#faf6ef" opacity="0.05"/>
+<g fill="#faf6ef" opacity="0.12">
+<circle cx="90" cy="90" r="4"/><circle cx="130" cy="90" r="4"/><circle cx="170" cy="90" r="4"/>
+<circle cx="90" cy="120" r="4"/><circle cx="130" cy="120" r="4"/><circle cx="170" cy="120" r="4"/>
+</g>
+<g filter="url(#sh)">
+<g transform="rotate(-9 285 300)">
+<rect x="170" y="150" width="230" height="300" rx="10" fill="url(#card)"/>
+<path d="M400 150 L400 178 L372 150 Z" fill="#e7e5e4"/>
+<rect x="192" y="178" width="140" height="13" rx="4" fill="#14532d"/>
+<rect x="192" y="208" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="192" y="228" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="192" y="248" width="130" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="192" y="278" width="186" height="86" rx="6" fill="#dcfce7"/>
+<rect x="192" y="382" width="76" height="26" rx="13" fill="#b45309"/>
+<text x="230" y="400" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">EPUB</text>
+</g>
+<g transform="rotate(-2 435 275)">
+<rect x="320" y="125" width="230" height="300" rx="10" fill="url(#card)"/>
+<path d="M550 125 L550 153 L522 125 Z" fill="#e7e5e4"/>
+<rect x="342" y="153" width="150" height="13" rx="4" fill="#14532d"/>
+<rect x="342" y="183" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="342" y="203" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="342" y="223" width="120" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="342" y="253" width="186" height="86" rx="6" fill="#fbcfe8"/>
+<rect x="342" y="357" width="70" height="26" rx="13" fill="#e11d48"/>
+<text x="377" y="375" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">PDF</text>
+</g>
+<g transform="rotate(5 585 300)">
+<rect x="470" y="150" width="230" height="300" rx="10" fill="url(#card)"/>
+<path d="M700 150 L700 178 L672 150 Z" fill="#e7e5e4"/>
+<rect x="492" y="178" width="145" height="13" rx="4" fill="#14532d"/>
+<rect x="492" y="208" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="492" y="228" width="186" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="492" y="248" width="140" height="9" rx="4" fill="#d6d3d1"/>
+<rect x="492" y="278" width="186" height="86" rx="6" fill="#fef3c7"/>
+<rect x="492" y="382" width="76" height="26" rx="13" fill="#166534"/>
+<text x="530" y="400" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">DOCX</text>
+</g>
+</g>
+<circle cx="900" cy="265" r="104" fill="#e11d48" filter="url(#sh)"/>
+<circle cx="900" cy="265" r="104" fill="none" stroke="#fda4af" stroke-width="2" opacity="0.55"/>
+<circle cx="900" cy="265" r="82" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="386 129" opacity="0.45" transform="rotate(-90 900 265)"/>
+<path d="M900 205 v105 M858 268 l42 42 42-42" stroke="#fff" stroke-width="17" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1010 150 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z" fill="#fbbf24"/>
+<path d="M790 380 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#fbbf24"/>
+<g filter="url(#sh2)">
+<rect x="948" y="66" width="170" height="44" rx="22" fill="#b45309"/>
+<text x="1033" y="95" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#fff8e1" text-anchor="middle">100% FREE</text>
+</g>
+<text x="900" y="420" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#fefce8" text-anchor="middle">One click. No sign-up.</text>
+<g font-family="Georgia,serif" font-size="20" font-weight="bold" text-anchor="middle" filter="url(#sh2)">
+<rect x="660" y="492" width="84" height="46" rx="23" fill="#fffdf7"/><text x="702" y="522" fill="#14532d">PDF</text>
+<rect x="754" y="492" width="92" height="46" rx="23" fill="#fffdf7"/><text x="800" y="522" fill="#14532d">EPUB</text>
+<rect x="856" y="492" width="96" height="46" rx="23" fill="#fffdf7"/><text x="904" y="522" fill="#14532d">DOCX</text>
+<rect x="962" y="492" width="92" height="46" rx="23" fill="#fffdf7"/><text x="1008" y="522" fill="#14532d">PPTX</text>
+<rect x="1064" y="492" width="84" height="46" rx="23" fill="#fffdf7"/><text x="1106" y="522" fill="#14532d">TXT</text>
+</g>
+</svg>
