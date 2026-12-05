@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bipolar639-oss.github.io/scribd-downloader/sitemap.xml
+Sitemap: https://naveezy-oss.github.io/scribd-downloader/sitemap.xml

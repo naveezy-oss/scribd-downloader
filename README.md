@@ -2,7 +2,7 @@
 
 Free online Scribd Downloader — save Scribd documents, books and papers in PDF, EPUB, DOCX, PPTX and TXT formats. No sign-up, no watermark, works on all devices.
 
-Live site: https://bipolar639-oss.github.io/scribd-downloader/
+Live site: https://naveezy-oss.github.io/scribd-downloader/
 
 ## Pages
 
